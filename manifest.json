@@ -1,12 +1,1 @@
-{
-  "name": "主线30天｜2027行动系统",
-  "short_name": "主线30天",
-  "description": "15型深度档案、30天行动打卡、每周复盘与完成海报。",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#b0c6b3",
-  "theme_color": "#b0c6b3",
-  "icons": [
-    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml"}
-  ]
-}
+{"name":"年度仪式 · 完整版","short_name":"年度仪式","description":"2026六章复盘与2027年度关键词深度档案","start_url":"./","scope":"./","display":"standalone","background_color":"#DFDAD1","theme_color":"#DFDAD1","lang":"zh-CN","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
