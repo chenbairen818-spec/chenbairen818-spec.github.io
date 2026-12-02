@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#b0c6b3">
+<meta name="description" content="把2027年度关键词变成30天行动：15型深度档案、每日打卡、每周复盘与完成海报。">
+<title>主线30天｜2027行动系统</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<style>
+:root{--paper:#b0c6b3;--ink:#000;--accent:#db3356;--soft:rgba(255,255,255,.28);--fade:rgba(0,0,0,.62);--line:rgba(0,0,0,.24);--serif:"Noto Serif CJK SC","Songti SC","STSong","SimSun",serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font:16px/1.75 var(--sans);color:var(--ink);background-color:var(--paper);background-image:linear-gradient(90deg,transparent 31px,rgba(219,51,86,.32) 32px,transparent 33px),linear-gradient(rgba(0,0,0,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.055) 1px,transparent 1px);background-size:100% 100%,100% 32px,25% 100%;-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;top:24px;bottom:24px;left:10px;width:8px;pointer-events:none;background-image:radial-gradient(circle,#000 0 3px,transparent 3.5px);background-size:8px 76px;background-repeat:repeat-y;opacity:.7;z-index:2}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}button:disabled{opacity:.35;cursor:not-allowed}a{color:inherit}:focus{outline:3px solid var(--accent);outline-offset:3px}::selection{background:var(--accent);color:#fff}
+.view{display:none;min-height:100vh;padding:26px 22px 110px 46px}.view.active{display:block;animation:enter .7s var(--ease) both}@keyframes enter{from{opacity:0;transform:translateY(20px);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}.shell{width:100%;max-width:860px;margin:0 auto}.topline{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #000;padding-bottom:12px;margin-bottom:28px;font-size:12px;letter-spacing:.14em}.topline button{border:0;background:transparent;min-height:44px;padding:6px 0;text-decoration:underline}.brand{font-weight:800}.num{font-family:var(--serif);font-variant-numeric:tabular-nums}.eyebrow{font-size:12px;letter-spacing:.22em;font-weight:700;text-transform:uppercase;margin-bottom:14px}.muted{color:var(--fade)}.small{font-size:13px}.section{margin-top:34px}.section-head{display:flex;align-items:baseline;justify-content:space-between;border-top:2px solid #000;padding-top:12px;margin-bottom:16px}.section-head h2{font:700 25px/1.35 var(--serif)}.section-head span{font-size:12px;letter-spacing:.12em}.rule{border:0;border-top:1px solid var(--line);margin:20px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 20px;border:2px solid #000;background:transparent;font-weight:700;letter-spacing:.04em;text-align:center;transition:transform .2s var(--ease),background .2s,color .2s}.btn:active{transform:translateY(2px)}.btn-primary{background:#000;color:var(--paper)}.btn-accent{background:var(--accent);border-color:var(--accent);color:#fff}.btn-block{width:100%}.btn-row{display:flex;flex-wrap:wrap;margin:10px -5px 0}.btn-row .btn{flex:1;min-width:140px;margin:5px}.text-btn{border:0;background:transparent;text-decoration:underline;min-height:44px;padding:8px 0}.danger{color:#8d1533}
+/* 全屏封面 */
+#v-home{padding-top:22px}.home-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.12em;border-bottom:1px solid #000;padding-bottom:10px}.hero{min-height:calc(100vh - 90px);display:flex;flex-direction:column;justify-content:center;position:relative}.hero-title{font:900 52px/1.08 var(--serif);letter-spacing:-.055em;max-width:680px}.hero-title em{font-style:normal;color:var(--accent)}.hero-30{font:900 170px/.82 var(--serif);letter-spacing:-.09em;margin:30px 0 20px}.hero-30 span{font:700 20px/1 var(--sans);letter-spacing:.18em;writing-mode:vertical-rl;vertical-align:top;margin-left:12px}.hero-copy{max-width:520px;font-size:16px;margin-bottom:24px}.hero-specs{border-top:1px solid #000;border-bottom:1px solid #000;padding:12px 0;display:flex;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;margin-bottom:24px}.hero-specs span{margin-right:22px}.home-select{border-top:2px solid #000;padding-top:20px}.home-select h2{font:700 27px/1.4 var(--serif);margin-bottom:8px}.type-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-gap:8px;margin:20px 0}.type-chip{min-height:58px;border:1px solid #000;background:rgba(255,255,255,.1);padding:8px 4px;font-family:var(--serif);font-weight:700;font-size:17px}.type-chip small{display:block;font:11px/1.4 var(--sans);opacity:.6}.type-chip.selected{background:#000;color:var(--paper);border-color:#000}.home-action{position:sticky;bottom:12px;padding-top:10px;background:var(--paper)}
+/* 档案 */
+.kw-display{font:900 92px/1.05 var(--serif);letter-spacing:-.05em;margin:14px 0}.kw-pair{font-size:13px;letter-spacing:.18em;border-top:1px solid #000;border-bottom:1px solid #000;padding:10px 0}.manifesto{font:700 24px/1.65 var(--serif);margin:26px 0}.report-block{display:grid;grid-template-columns:42px 1fr;padding:20px 0;border-top:1px solid var(--line)}.report-no{font:700 25px/1 var(--serif);color:var(--accent)}.report-block h3{font-size:14px;letter-spacing:.12em;margin-bottom:8px}.report-block p{font-size:16px;line-height:1.9}.week-strip{display:grid;grid-gap:10px}.week-goal{display:grid;grid-template-columns:52px 1fr;border-top:1px solid #000;padding:14px 0}.week-goal strong{font:700 24px/1.4 var(--serif)}.week-goal p{font-size:15px}.notice{border-left:4px solid var(--accent);padding:8px 0 8px 14px;margin:22px 0;font-size:14px}
+/* 计划 */
+.progress-head{display:grid;grid-template-columns:1fr auto;align-items:end;border-bottom:2px solid #000;padding-bottom:18px}.progress-number{font:900 64px/1 var(--serif);letter-spacing:-.06em}.progress-number small{font:400 22px/1 var(--sans);letter-spacing:0}.progress-copy{text-align:right;font-size:13px}.progress-track{height:8px;border:1px solid #000;margin:14px 0 22px}.progress-fill{height:100%;width:0;background:var(--accent);transition:width .45s var(--ease)}.week-tabs{display:flex;overflow-x:auto;border-bottom:1px solid #000;margin-bottom:8px}.week-tab{flex:1;min-width:70px;min-height:46px;border:0;border-right:1px solid var(--line);background:transparent;font-size:13px;white-space:nowrap}.week-tab.active{background:#000;color:var(--paper)}.day-list{list-style:none}.day{display:grid;grid-template-columns:48px 1fr;position:relative;border-bottom:1px solid var(--line)}.day:before{content:"";position:absolute;left:21px;top:0;bottom:0;border-left:1px solid rgba(0,0,0,.3)}.day-marker{width:44px;padding-top:22px;text-align:center;z-index:1}.day-dot{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border:1px solid #000;background:var(--paper);font:700 12px/1 var(--serif);border-radius:50%}.day-button{border:0;background:transparent;text-align:left;padding:20px 0 20px 12px;min-height:84px;width:100%}.day-title{font-weight:700;line-height:1.55;padding-right:30px;position:relative}.day-title:after{content:"○";position:absolute;right:0;top:0;font-size:22px;color:#000}.day-meta{font-size:12px;color:var(--fade);margin-top:5px}.day.done .day-dot{background:var(--accent);border-color:var(--accent);color:#fff}.day.done .day-title{text-decoration:line-through;text-decoration-thickness:1px;opacity:.6}.day.done .day-title:after{content:"✓";color:var(--accent);font-weight:800}.day.done .day-button{padding-left:18px;transition:padding .25s var(--ease)}
+/* 复盘 */
+.review-week{margin-bottom:34px}.review-week h3{font:700 27px/1.4 var(--serif);border-bottom:2px solid #000;padding-bottom:10px;margin-bottom:14px}.review-week h3 span{font:700 12px/1 var(--sans);letter-spacing:.14em;color:var(--accent);margin-right:10px}.field{margin:18px 0}.field label{display:block;font-weight:700;margin-bottom:8px}.field textarea{width:100%;min-height:92px;border:1px solid #000;background:rgba(255,255,255,.18);padding:12px;resize:vertical;line-height:1.7;border-radius:0}.saved-note{font-size:12px;color:var(--fade);text-align:right;margin-top:6px}
+/* 海报与弹层 */
+.poster-paper{background:rgba(255,255,255,.3);border:2px solid #000;padding:28px 24px;position:relative;margin:22px 0}.poster-paper:before,.poster-paper:after{content:"";position:absolute;width:20px;height:20px;border-color:var(--accent)}.poster-paper:before{top:-7px;left:-7px;border-top:3px solid var(--accent);border-left:3px solid var(--accent)}.poster-paper:after{right:-7px;bottom:-7px;border-right:3px solid var(--accent);border-bottom:3px solid var(--accent)}.poster-paper h2{font:900 44px/1.2 var(--serif)}.poster-big{font:900 80px/1 var(--serif);margin:26px 0}.poster-stat{border-top:1px solid #000;border-bottom:1px solid #000;padding:12px 0;margin:18px 0}.poster-quote{font:700 20px/1.7 var(--serif)}.overlay{display:none;position:fixed;z-index:50;top:0;right:0;bottom:0;left:0;background:rgba(0,0,0,.78);padding:24px;align-items:center;justify-content:center}.overlay.open{display:flex}.overlay-inner{width:100%;max-width:420px;max-height:94vh;overflow-y:auto;text-align:center}.overlay-inner img{display:block;width:100%;height:auto;border:1px solid #fff}.overlay-tip{color:#fff;font-size:13px;margin:12px 0}.overlay .btn{margin:4px}.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%) translateY(12px);background:#000;color:#fff;padding:11px 18px;z-index:80;opacity:0;pointer-events:none;transition:.25s var(--ease);font-size:13px;max-width:88vw;text-align:center}.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* 固定导航 */
+.bottom-nav{display:none;position:fixed;z-index:20;left:0;right:0;bottom:0;background:var(--paper);border-top:2px solid #000;padding-bottom:env(safe-area-inset-bottom,0px)}.bottom-nav.show{display:flex}.nav-btn{flex:1;min-height:62px;border:0;border-right:1px solid var(--line);background:transparent;font-size:12px;padding:8px 2px}.nav-btn strong{display:block;font:700 18px/1.2 var(--serif);margin-bottom:3px}.nav-btn.active{background:#000;color:var(--paper)}
+@media(min-width:680px){.view{padding:38px 44px 120px 70px}.hero-title{font-size:76px}.hero-30{font-size:250px}.type-grid{grid-template-columns:repeat(5,1fr)}.week-strip{grid-template-columns:1fr 1fr;grid-gap:0 28px}.kw-display{font-size:130px}.bottom-nav{left:50%;right:auto;transform:translateX(-50%);width:560px;border:2px solid #000;bottom:14px}.toast{bottom:100px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main id="app">
+<section class="view active" id="v-home">
+  <div class="shell">
+    <div class="home-top"><span class="brand">主线 30 天</span><span>2027 / DEEP EDITION</span></div>
+    <div class="hero">
+      <div class="eyebrow">ONE KEYWORD · ONE MONTH · REAL CHANGE</div>
+      <h1 class="hero-title">把年度关键词，<br>变成<em>做完的事。</em></h1>
+      <div class="hero-30">30<span>DAYS</span></div>
+      <p class="hero-copy">不是再看一遍测试结果，而是给它一套可执行的路线。选择你的年度关键词，领取深度档案、30天行动、每周复盘和完成海报。</p>
+      <div class="hero-specs"><span>15 型深度档案</span><span>30 天行动</span><span>4 次周复盘</span><span>本地保存</span></div>
+      <button class="btn btn-primary" id="hero-start">选择我的年度关键词 ↓</button>
+    </div>
+    <div class="home-select" id="type-select">
+      <div class="eyebrow">STEP 01 / YOUR TYPE</div>
+      <h2>你的 2027 年度关键词是？</h2>
+      <p class="muted small">对应免费测试的15种结果。还没测过，也可以选此刻最像你的一个。</p>
+      <div class="type-grid" id="type-grid"></div>
+      <div class="home-action"><button class="btn btn-accent btn-block" id="build-plan" disabled>生成我的30天主线方案 →</button></div>
+      <p class="small muted" style="margin-top:16px">无需注册。行动和复盘仅保存在本机浏览器；清除数据会丢失，请保留重要内容。</p>
+    </div>
+  </div>
+</section>
+<section class="view" id="v-report"><div class="shell">
+  <div class="topline"><span class="brand">01 / 深度档案</span><button data-reset>更换关键词</button></div>
+  <div class="eyebrow">YOUR 2027 OPERATING MANUAL</div><div class="kw-display" id="report-kw"></div>
+  <div class="kw-pair" id="report-pair"></div><p class="manifesto" id="report-manifesto"></p>
+  <div id="report-blocks"></div>
+  <div class="notice" id="report-notice"></div>
+  <div class="section"><div class="section-head"><h2>四周，只走一条主线</h2><span>ROADMAP</span></div><div class="week-strip" id="week-goals"></div></div>
+  <div class="btn-row"><button class="btn btn-primary" data-nav="v-plan">开始第1天 →</button><button class="btn" data-nav="v-review">先写本周复盘</button></div>
+</div></section>
+<section class="view" id="v-plan"><div class="shell">
+  <div class="topline"><span class="brand">02 / 30天行动</span><button data-reset>更换关键词</button></div>
+  <div class="progress-head"><div><div class="eyebrow">ACTION, NOT RESOLUTION</div><div class="progress-number"><span id="done-count">0</span><small> / 30</small></div></div><div class="progress-copy"><strong id="progress-percent">0%</strong><br><span class="muted" id="progress-label">从今天开始</span></div></div>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+  <div class="week-tabs" id="week-tabs"></div><ol class="day-list" id="day-list"></ol>
+  <p class="small muted" style="margin-top:18px">不按自然日期锁死。今天做第1天，中断后接着走，不用补卡惩罚自己。</p>
+</div></section>
+<section class="view" id="v-review"><div class="shell">
+  <div class="topline"><span class="brand">03 / 每周复盘</span><button data-reset>更换关键词</button></div>
+  <div class="eyebrow">ADJUST THE METHOD, KEEP THE DIRECTION</div><h1 style="font:900 40px/1.25 var(--serif)">每周只调方法，<br>不轻易换方向。</h1>
+  <p class="muted" style="margin-top:14px">建议完成每7天行动后填写。没完成也可以写，诚实比整齐更有用。</p>
+  <div id="review-weeks" class="section"></div>
+  <button class="btn btn-primary btn-block" data-nav="v-poster">查看我的阶段海报 →</button>
+</div></section>
+<section class="view" id="v-poster"><div class="shell">
+  <div class="topline"><span class="brand">04 / 行动海报</span><button data-reset>更换关键词</button></div>
+  <div class="eyebrow">EVIDENCE OVER INTENTION</div>
+  <div class="poster-paper"><div class="small">我的 2027 主线行动</div><h2 id="poster-kw"></h2><div class="poster-big"><span id="poster-days">0</span><span style="font-size:20px"> / 30 天</span></div><div class="poster-stat" id="poster-stat"></div><p class="poster-quote" id="poster-quote"></p><p class="small muted" style="margin-top:24px">主线30天 · 不是许愿，是留下证据</p></div>
+  <div class="btn-row"><button class="btn btn-primary" id="make-poster">生成高清海报</button><button class="btn" data-nav="v-plan">继续打卡</button></div>
+  <button class="text-btn danger" id="clear-progress">清空本机记录，重新开始</button>
+</div></section>
+</main>
+<nav class="bottom-nav" id="bottom-nav" aria-label="主要功能">
+<button class="nav-btn" data-nav="v-report"><strong>壹</strong>深度档案</button><button class="nav-btn" data-nav="v-plan"><strong>贰</strong>30天行动</button><button class="nav-btn" data-nav="v-review"><strong>叁</strong>每周复盘</button><button class="nav-btn" data-nav="v-poster"><strong>肆</strong>行动海报</button>
+</nav>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="保存行动海报"><div class="overlay-inner"><img id="overlay-img" alt="我的30天行动海报"><p class="overlay-tip">长按图片保存，或点击下载</p><button class="btn btn-accent" id="download-poster">下载海报</button><button class="btn" id="close-overlay" style="color:#fff;border-color:#fff">关闭</button></div></div>
+<div class="toast" id="toast"></div>
+<script src="./data.js"></script><script src="./app.js"></script><script src="./pwa.js"></script>
+</body></html>

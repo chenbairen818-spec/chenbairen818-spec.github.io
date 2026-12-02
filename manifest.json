@@ -1,0 +1,12 @@
+{
+  "name": "主线30天｜2027行动系统",
+  "short_name": "主线30天",
+  "description": "15型深度档案、30天行动打卡、每周复盘与完成海报。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#b0c6b3",
+  "theme_color": "#b0c6b3",
+  "icons": [
+    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
